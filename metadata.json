@@ -1,0 +1,5 @@
+{
+  "name": "User Profile Journey",
+  "description": "A simple 3-page journey application to select, create, and manage user profiles for adults and children. It features a profile selection screen and a dynamic form for adding new profiles.",
+  "requestFramePermissions": []
+}
